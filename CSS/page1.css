@@ -1,0 +1,16 @@
+/* STREAMING_CHUNK:Page 1 specific styling */
+.border-cyber-pink {
+border: 2px solid var(--neon-pink);
+box-shadow: inset 0 0 15px rgba(255, 0, 127, 0.2), 0 0 10px rgba(255, 0, 127, 0.3);
+}
+
+.btn-cyber-pink {
+border-color: var(--neon-pink);
+color: var(--neon-pink);
+}
+
+.btn-cyber-pink:hover {
+background: var(--neon-pink);
+color: var(--bg-dark);
+box-shadow: 0 0 20px var(--neon-pink);
+}
